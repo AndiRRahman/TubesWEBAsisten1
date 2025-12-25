@@ -1,0 +1,32 @@
+/* Menggantikan style="overflow: hidden;" pada body-login dan form-login */
+.body-login, 
+.form-login {
+    overflow: hidden;
+}
+
+/* Menggantikan style="width: 80%;" pada flash */
+.flash {
+    width: 80%;
+    /* margin: 0 auto; -> Tambahkan ini jika ingin flash message rata tengah */
+}
+
+/* Menggantikan style="display: flex; justify-content: end; margin-top: 10px;" */
+.forgot-pass-row {
+    display: flex; 
+    justify-content: flex-end; /* Note: 'end' valid, tapi 'flex-end' lebih support browser lama */
+    margin-top: 10px;
+}
+
+/* Menggantikan style="color: black; font-size: 14px; font-weight: 500;" */
+.forgot-pass-link {
+    color: black; 
+    font-size: 14px; 
+    font-weight: 500;
+    text-decoration: none; /* Opsional: agar rapi */
+    transition: color 0.3s; /* Agar perubahan warna halus */
+}
+
+/* Menggantikan onmouseover="this.style.color='#cad6ff'" */
+.forgot-pass-link:hover {
+    color: #cad6ff;
+}

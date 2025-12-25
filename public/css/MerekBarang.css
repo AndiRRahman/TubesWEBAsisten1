@@ -1,0 +1,114 @@
+/* --- Global & Layout --- */
+.content-beranda {
+    overflow: hidden;
+}
+
+/* --- Modal Styles --- */
+.modal-radius {
+    border-radius: 15px;
+}
+
+.modal-body-center {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lottie-size {
+    width: 250px;
+    height: 250px;
+}
+
+.text-confirm {
+    color: #385161;
+    opacity: 0.6;
+    font-weight: 500;
+    font-size: medium;
+}
+
+.btn-w100 {
+    width: 100px;
+}
+
+/* --- Flash Message --- */
+.flash-wrapper {
+    width: 40%;
+    margin-left: 15px;
+}
+
+/* --- Toolbar (Search & Add Button) --- */
+.toolbar-fitur {
+    display: flex;
+    justify-content: space-between;
+}
+
+.shadow-box {
+    box-shadow: 5px 5px 10px 0px rgba(0, 0, 0, 0.5);
+}
+
+.search-wrapper {
+    width: 350px;
+}
+
+.btn-search {
+    width: 60px;
+}
+
+.input-h45 {
+    height: 45px;
+}
+
+/* --- Table Styles --- */
+.table-wrapper {
+    padding: 10px;
+    overflow: auto;
+    border-radius: 5px;
+    /* shadow-box class already handles the box-shadow */
+}
+
+#dataTable {
+    width: 100%;
+}
+
+.table-row-sm {
+    font-size: 14px;
+}
+
+.text-cap {
+    text-transform: capitalize;
+}
+
+.action-cell {
+    display: flex;
+}
+
+/* --- Form Input Styles (Modal Tambah) --- */
+.input-merek {
+    width: 250px;
+    text-transform: capitalize;
+}
+
+.footer-spacer {
+    margin-right: 30%;
+}
+
+.submit-wrapper {
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    align-items: end;
+}
+
+/* --- Icons Colors --- */
+.icon-white {
+    color: #ffffff;
+}
+
+.icon-red {
+    color: #cc3030;
+}
+
+.icon-green {
+    color: #30cc30;
+}

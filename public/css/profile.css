@@ -1,0 +1,117 @@
+/* --- Style Awal --- */
+p {
+    opacity: 0.5;
+    font-family: "Poppins", sans-serif;
+}
+
+.btn {
+    width: 20%;
+    margin: 15px;
+    background-color: #0C1740;
+    color: white;
+    border-radius: 8px;
+}
+
+.btn i{
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    color: white;
+}
+
+.card-header{
+    background-color: #0C1740;
+    color: white;
+}
+
+.card {
+    box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.3);
+    width: 70%;
+}
+
+.card-body {
+    display: flex;
+    gap: 100px;
+}
+
+/* --- Style Hasil Clean Code (Ekstraksi) --- */
+.main-body {
+    height: 95vh;
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 50px;
+    width: 100%;
+}
+
+.card-container-center {
+    justify-content: center;
+    width: 100%; /* Digabung dengan d-flex yang sudah ada di class HTML */
+}
+
+.photo-wrapper {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-img {
+    border-radius: 50%;
+    height: 180px;
+    width: 180px;
+    object-fit: cover;
+}
+
+.user-name {
+    font-weight: 600;
+    margin-bottom: 0;
+    font-size: 25px;
+}
+
+.user-role {
+    font-size: 15px;
+    /* Catatan: Di kode asli tertulis "white;" yang bukan syntax valid. 
+       Jika maksudnya warna putih, tambahkan "color: white;" di sini. */
+}
+
+.flash-wrapper {
+    width: 100%;
+}
+
+.flash-content {
+    width: 80%;
+    margin-left: 15px;
+}
+
+.icon-style {
+    color: #ffffff;
+    margin-right: 10px;
+}
+
+/* Modal Styles */
+.modal-rounded {
+    border-radius: 15px;
+}
+
+.form-wrapper {
+    width: 70%;
+    padding-left: 15px;
+}
+
+.input-full {
+    width: 100%;
+}
+
+.modal-footer-custom {
+    margin-right: 30%;
+}
+
+.submit-btn-wrapper {
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    align-items: end;
+}
